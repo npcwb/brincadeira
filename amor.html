@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Você me ama?</title>
+  <style>
+    body {
+      height: 100vh;
+      margin: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      font-family: Arial, sans-serif;
+      overflow: hidden;
+    }
+
+    button {
+      padding: 15px 25px;
+      font-size: 18px;
+      margin: 10px;
+    }
+
+    #nao {
+      position: absolute;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Vai me dar o cuzin ? 💖</h1>
+
+  <button onclick="alert('Sabia 😍❤️')">Sim</button>
+  <button id="nao">Não</button>
+
+  <script>
+    const nao = document.getElementById("nao");
+
+    function fugir() {
+      const x = Math.random() * (window.innerWidth - nao.offsetWidth);
+      const y = Math.random() * (window.innerHeight - nao.offsetHeight);
+      nao.style.left = x + "px";
+      nao.style.top = y + "px";
+    }
+
+    nao.addEventListener("mouseover", fugir);
+    nao.addEventListener("touchstart", fugir);
+  </script>
+
+</body>
+</html>
